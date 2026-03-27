@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.box {
+  background: lightblue;
+  padding: 20px;
+  margin: 20px;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+  .box {
+    background: lightcoral;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Front-End Demonstration</h1>
+
+<div class="box">
+  <h2>Styled Element</h2>
+  <p>This box is styled using CSS.</p>
+  <button onclick="showMessage()">Click Me</button>
+</div>
+
+<script>
+function showMessage() {
+  alert("Button clicked!");
+}
+</script>
+
+</body>
+</html>
